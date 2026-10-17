@@ -1,5 +1,9 @@
-📘 README — Projecte Web d’Assessorament Energètic
-🧭 Objectiu del projecte
+## 📘 README — Projecte Web d’Assessorament Energètic
+
+## Tots els drets reservats. Aquesta demo no concedeix cap dret d'ús, còpia ni modificació.
+
+Si t'interessa un projecte similar o t'agrada el que estàs veient contacta'm per privat o al mail: [nanoxtechnologies@gmail.com]
+##🧭 Objectiu del projecte
 Crear una web moderna, clara i professional per oferir serveis d’assessorament energètic, amb un disseny net, contingut útil i funcionalitats que ajudin l’usuari a contactar, comparar factures i entendre com pot estalviar energia.
 
 Aquesta web ha de transmetre:
@@ -12,7 +16,7 @@ Transparència
 
 Facilitat d’ús
 
-🏗️ Estructura general del projecte
+## 🏗️ Estructura general del projecte
 La web es construirà en fases, començant per una versió estàtica i evolucionant cap a funcionalitats dinàmiques.
 
 Fase 1 — Versió estàtica (Frontend pur)
