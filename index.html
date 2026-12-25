@@ -134,11 +134,11 @@
     <script>
         // Carrega diferida del modal en fer el primer scroll o interacció
         const loadModal = () => {
-        fetch('./html/modal.html')
-            .then(r => r.text())
-            .then(html => {
-                document.getElementById('modal-container').innerHTML = html;
-            });
+            fetch('./html/modal.html')
+                .then(r => r.text())
+                .then(html => {
+                    document.getElementById('modal-container').innerHTML = html;
+                });
         };
         window.addEventListener('pointerdown', loadModal, { once: true });
         window.addEventListener('scroll', loadModal, { once: true });
