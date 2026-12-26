@@ -137,6 +137,9 @@ body {
 }
 
  .opcio {
+    display: block;
+    text-decoration: none;
+    color: inherit;
     position: relative;
     width: 100%;
     height: 220px; /* pots ajustar-ho */
