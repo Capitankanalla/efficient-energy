@@ -24,11 +24,13 @@
     "intro": "Algunos de nuestros clientes y lo que destacan de nuestro servicio.",
     "logos": [
       "data/logos/FVHlogo2.webp",
-      "data/logos/logo-gubern.webp",
+      "data/logos/GremiSerrallers.webp",
       "data/logos/logoCryogas.webp",
+      "data/logos/serviNautic2000.webp",
       "data/logos/logoInnoenvas1.webp",
       "data/logos/ECdMLogo.webp",
-      "data/logos/francadentLogo.webp"
+      "data/logos/francadentLogo.webp",
+      "data/logos/Bremen.webp"
     ],
     "quotes": [
       "“Tu asesoramiento me da estabilidad y tranquilidad, y eso para mí tiene mucho valor.” C.T.",

@@ -23,12 +23,14 @@
     "title": "Companies that trust us",
     "intro": "Some of our clients and what they highlight about our service.",
     "logos": [
-      "data/logos/FVHlogo2.png",
-      "data/logos/logo-gubern.png",
+      "data/logos/FVHlogo2.webp",
+      "data/logos/GremiSerrallers.webp",
       "data/logos/logoCryogas.webp",
+      "data/logos/serviNautic2000.webp",
       "data/logos/logoInnoenvas1.webp",
-      "data/logos/ECdMLogo.png",
-      "data/logos/francadentLogo.png"
+      "data/logos/ECdMLogo.webp",
+      "data/logos/francadentLogo.webp",
+      "data/logos/Bremen.webp"
     ],
     "quotes": [
       "“Your advice gives me stability and peace of mind, and that has great value for me.” C.T.",
